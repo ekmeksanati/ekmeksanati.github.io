@@ -12,7 +12,8 @@
  a.mmenu.active{background:#d9b97a}
  #mainbg{background:none}
  #sidebar{width:100%;height:auto;float:none}
- #sidebar>img,#search{display:none}
+ #sidebar>img{display:none}
+ #search{display:block}
  .m-toggle{display:block;width:100%;margin:6px 0;padding:12px;font:bold 16px verdana,sans-serif;background:#8a4b12;color:#fff;border:0;border-radius:4px}
  #sidebar.m-closed #smenu{display:none}
  #smenu a.smenu{display:block;padding:8px 10px;border-bottom:1px solid #e6d8bd}

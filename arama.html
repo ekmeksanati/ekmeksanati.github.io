@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarif ve sayfa arama - Ekmek Sanatı</title>
+<meta name="description" content="Ekmek Sanatı sitesinde tarif, teknik ve yazı arama.">
+<link rel="canonical" href="https://ekmeksanati.com/arama.html">
+<style>
+body{font-family:Georgia,serif;background:#faf3e6;color:#3d2a17;margin:0}
+.w{max-width:760px;margin:0 auto;padding:16px}
+a{color:#8a4b12}h1{font-size:1.6rem}
+form{display:flex;gap:8px}input{flex:1;font:inherit;padding:12px;border:1px solid #b99a6a;border-radius:6px}
+button{font:inherit;padding:12px 18px;border:0;border-radius:6px;background:#8a4b12;color:#fff}
+.r{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e6d8bd}
+.r img{width:84px;height:84px;object-fit:cover;border-radius:6px;flex:none;background:#e6d8bd}
+.r b{display:block}.r span{font-size:.92rem;color:#6a5238}
+#n{margin:12px 0;color:#6a5238}
+</style></head><body><div class="w">
+<p><a href="index.html">← Ekmek Sanatı ana sayfa</a></p>
+<h1>Tarif ve sayfa arama</h1>
+<form id="f" role="search"><input id="q" type="search" placeholder="Örn: zeytinli, çavdar, ekşi maya, Beko" autofocus><button>Ara</button></form>
+<div id="n"></div><div id="res"></div></div>
+<script>
+function norm(s){return s.toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ç/g,'c').replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u').replace(/i̇/g,'i')}
+var D=null,q=document.getElementById('q'),res=document.getElementById('res'),n=document.getElementById('n');
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function run(){
+ var t=norm(q.value).split(/\s+/).filter(Boolean);
+ if(!D||!t.length){res.innerHTML='';n.textContent=D?'':'Yükleniyor…';return}
+ var out=[];
+ D.forEach(function(d){var sc=0;
+  for(var i=0;i<t.length;i++){
+   var a=d.t.indexOf(t[i])>=0,b=d.x.indexOf(t[i])>=0;
+   if(!a&&!b){sc=-1;break}
+   sc+=a?10:1;}
+  if(sc>0){if(d.t.indexOf(t.join(' '))>=0)sc+=20;out.push([sc,d])}});
+ out.sort(function(a,b){return b[0]-a[0]});
+ n.textContent=out.length+' sonuç';
+ res.innerHTML=out.slice(0,60).map(function(o){var d=o[1];
+  return '<a class="r" href="'+d.u+'" style="text-decoration:none;color:inherit">'+(d.i?'<img loading="lazy" src="'+d.i+'" alt="">':'<img alt="">')+'<div><b>'+esc(d.n)+'</b><span>'+esc(d.s)+'</span></div></a>'}).join('');
+}
+fetch('search-index.json').then(function(r){return r.json()}).then(function(j){
+ D=j.map(function(e){return{u:e[0],n:e[1],s:e[2].slice(0,140),t:norm(e[1]),x:norm(e[2]),i:e[3]}});
+ var p=new URLSearchParams(location.search).get('q');if(p)q.value=p;run();
+});
+document.getElementById('f').onsubmit=function(e){e.preventDefault();run();history.replaceState(null,'','?q='+encodeURIComponent(q.value))};
+q.oninput=run;
+n.textContent='Yükleniyor…';
+</script></body></html>
