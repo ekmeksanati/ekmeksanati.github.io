@@ -1,0 +1,380 @@
+[
+ {
+  "name": "Evde Adim Adim Ekmek Yapımı",
+  "clips": [
+   {
+    "t": "Malzemelerin Hazırlanmasi",
+    "d": "Malzemelerin hazırlanmasi, karıştırilmasi ve yoğrulmaya başlanmasi.",
+    "v": "videolar/g1/v01.mp4",
+    "p": "videolar/g1/v01.jpg"
+   },
+   {
+    "t": "Kıvam Ayarı",
+    "d": "Yoğrulmaya başlamadan önce yeterli kıvamda olmayan hamura su ilavesi ile yumusatilmasi.",
+    "v": "videolar/g1/v02.mp4",
+    "p": "videolar/g1/v02.jpg"
+   },
+   {
+    "t": "Tuz İlavesi",
+    "d": "Tuz geç ilave edilerek mayanin rahat hareket etmesi ve gluten olusumunun hizlanmasi sağlanir.",
+    "v": "videolar/g1/v03.mp4",
+    "p": "videolar/g1/v03.jpg"
+   },
+   {
+    "t": "Gluten Penceresi Testi",
+    "d": "Yoğurma esnasinda kıvam kontrolü için hamurdan koparilan bir parca gerdirilerek gluten olusumu kontrolü yapilir. Gerdirilen parca yirtilmadan ince acilabiliyorsa hamur kıvama gelmis demektir.",
+    "v": "videolar/g1/v04.mp4",
+    "p": "videolar/g1/v04.jpg"
+   },
+   {
+    "t": "Yoğurma Süreci ve Yöntemi",
+    "d": "Hamur, gösterilen yöntemle 12-15 dk. arasi yoğrulur. Kulak memesinden biraz daha yumuşak ve puruzsuz bir hal alir. Parmaginiz ile bastirinca geri gelebilmelidir.",
+    "v": "videolar/g1/v05.mp4",
+    "p": "videolar/g1/v05.jpg"
+   },
+   {
+    "t": "Somun Ekmek Hamurunun Mayalandırilmasi",
+    "d": "En az 7 lt.lik bir kap olmali ve dip ve yan taraflari çok az sivi yag ile yaglanmalidir. Hamurun ilk konulma aninda eristigi yer uygun kalemle isaretlenirse kabarma miktari gözlenebilir.",
+    "v": "videolar/g1/v06.mp4",
+    "p": "videolar/g1/v06.jpg"
+   },
+   {
+    "t": "Somun Ekmek Hamurunun Tartılarak Kesilmesi",
+    "d": "İlk mayalanmasini gerCeklestiren hamur, tartilarak esit miktarlarda kesilir ve 5-10 dk. dinlenmeye birakilir.",
+    "v": "videolar/g1/v07.mp4",
+    "p": "videolar/g1/v07.jpg"
+   },
+   {
+    "t": "Somun Ekmek Hamurunun Şekillendirilmesi ve Kabarmaya Hazırlanmasi",
+    "d": "Hamura somun seklinin verilmesi ve kabarmasinin sağlanmasi",
+    "v": "videolar/g1/v08.mp4",
+    "p": "videolar/g1/v08.jpg"
+   },
+   {
+    "t": "Somun Ekmek Hamurunun Çizilmesi ve Islatılması",
+    "d": "Kabarma sonrasi fırına verilmeden önce usulune uygun Çizilmesi ve ustunun nemlendirilmesi",
+    "v": "videolar/g1/v09.mp4",
+    "p": "videolar/g1/v09.jpg"
+   },
+   {
+    "t": "Somun Ekmek Hamurlarinin Fırına Verilmesi",
+    "d": "Kürek ve pişirme kagidi yardimiyla Somunlar, içine ekmek tasi konulmus ve önceden ısıtılmis fırında fırın tasina birakilir.",
+    "v": "videolar/g1/v10.mp4",
+    "p": "videolar/g1/v10.jpg"
+   },
+   {
+    "t": "Fırınin Isısınin Düşürulmesi",
+    "d": "İlk 10 dk. sonrasinda fırınin ısısı 230 santigrat dereceden 200 santigrat dereceye dusurulur. Bu şekilde 20-25 dk. daha pişirilir.",
+    "v": "videolar/g1/v11.mp4",
+    "p": "videolar/g1/v11.jpg"
+   },
+   {
+    "t": "Yer ve Yön Değiştirme",
+    "d": "Fırında pişmekte olan somun ekmekler homojen pişmeleri için yer ve yön degistirilirler.",
+    "v": "videolar/g1/v12.mp4",
+    "p": "videolar/g1/v12.jpg"
+   },
+   {
+    "t": "Pişme Kontrolü ve Fırından Alma",
+    "d": "Pişen somun ekmeklerin pişme kontrolü ve fırından çıkarilmasi yapilir",
+    "v": "videolar/g1/v13.mp4",
+    "p": "videolar/g1/v13.jpg"
+   },
+   {
+    "t": "Somun Ekmeklerin Son Kontrolü ve Dinlendirme",
+    "d": "Pişen ve fırından disari alinan somun ekmekler gözle kontrol edilir ve izgara uzerinde pamuklu beze sarilarak dinlendirilir.",
+    "v": "videolar/g1/v14.mp4",
+    "p": "videolar/g1/v14.jpg"
+   },
+   {
+    "t": "Yumuşak Kabuklu Köy Ekmeği Hamurunun şekillendirilmesi ve Kabarmaya Hazırlanmasi",
+    "d": "Hamura topan seklinin verilmesi ve kalipta kabarmasinin sağlanmasi",
+    "v": "videolar/g1/v15.mp4",
+    "p": "videolar/g1/v15.jpg"
+   },
+   {
+    "t": "Yumuşak Kabuklu Köy Ekmeği Hamurunun Kalıptan Küreğe Alınması ve Çizilmesi",
+    "d": "Kabarmasini tamamlamis hamurun kalıptan küreğe alınması ve fırına verilmeden hemen önce usulune uygun çizilmesi",
+    "v": "videolar/g1/v16.mp4",
+    "p": "videolar/g1/v16.jpg"
+   },
+   {
+    "t": "Yumuşak Kabuklu Köy Ekmeği Hamurunun Fırına Verilmesi",
+    "d": "Önceden 230 derece ısıtılmis fırında, ekmektasi uzerinde 10 dk. 230 derecede, 25-30 dk.da 200 derecede pişirilir",
+    "v": "videolar/g1/v17.mp4",
+    "p": "videolar/g1/v17.jpg"
+   },
+   {
+    "t": "Yumuşak Kabuklu Köy Ekmeğinin Fırından Alınması",
+    "d": "Pişen ekmeğin pişme kontrolü yapilir ve fırından disari alinir",
+    "v": "videolar/g1/v18.mp4",
+    "p": "videolar/g1/v18.jpg"
+   },
+   {
+    "t": "Yumuşak Kabuklu Köy Ekmeğinin Son Kontrolü ve Dinlendirme",
+    "d": "Fırından alinan ekmeğin son kontrolünun yapilarak izgara uzerinde pamuklu beze sarilip dinlendirilmesi",
+    "v": "videolar/g1/v19.mp4",
+    "p": "videolar/g1/v19.jpg"
+   },
+   {
+    "t": "Kıtır Kabuklu Köy Ekmeği Hamurunun şekillendirilmesi ve Kabarmaya Hazırlanmasi",
+    "d": "Hamura topan seklinin verilmesi ve pişirme kagidi uzerinde kabarmasinin sağlanmasi",
+    "v": "videolar/g1/v20.mp4",
+    "p": "videolar/g1/v20.jpg"
+   },
+   {
+    "t": "Kıtır Kabuklu Köy Ekmeği Hamurunun Çizilmesi ve Üzerine Su Püskürtulmesi",
+    "d": "Kabarmasini tamamlayan hamurun usulune uygun Çizilmesi ve su puskurtulerek kabugunun islatilmasi yapilir.",
+    "v": "videolar/g1/v21.mp4",
+    "p": "videolar/g1/v21.jpg"
+   },
+   {
+    "t": "Kıtır Kabuklu Köy Ekmeği Hamurunun Fırına Verilmesi",
+    "d": "Önceden 230 derece ısıtılmis fırında, ekmektasi uzerinde 10 dk. 230 derecede, 25-30 dk.da 200 derecede pişirilir",
+    "v": "videolar/g1/v22.mp4",
+    "p": "videolar/g1/v22.jpg"
+   },
+   {
+    "t": "Kıtır Kabuklu Köy Ekmeğinin Fırından Alınması",
+    "d": "Fırından alinan ekmeğin son kontrolünun yapilarak izgara uzerinde pamuklu beze sarilip dinlendirilmesi",
+    "v": "videolar/g1/v23.mp4",
+    "p": "videolar/g1/v23.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Evde Ekmek Yapımına Yönelik Teknikler",
+  "clips": [
+   {
+    "t": "Yumuşak Hamur Yoğurma Tekniği",
+    "d": "Sivi orani yuksek olduğu için elde yoğrulmasi zor olan hamurlarin yoğrulmasina iliskin tekniktir.",
+    "v": "videolar/g2/v01.mp4",
+    "p": "videolar/g2/v01.jpg"
+   },
+   {
+    "t": "Ezerek Katlama Tekniği",
+    "d": "Hamurda gluten yapisinin çok daha guclu olmasi ve iri bosluklar kalmamasi için hava kabarçıklarinin çıkarilarak zarflanma usulu katlama teknigidir.",
+    "v": "videolar/g2/v02.mp4",
+    "p": "videolar/g2/v02.jpg"
+   },
+   {
+    "t": "Ezmeden Katlama Tekniği",
+    "d": "Hamurda gluten yapisinin çok daha guclu olmasi ve iri bosluklar kalmasi için hava kabarçıklarinin kacirilmadan zarflanma usulu katlama teknigidir.",
+    "v": "videolar/g2/v03.mp4",
+    "p": "videolar/g2/v03.jpg"
+   },
+   {
+    "t": "Hamuru Dinlendirme Tekniği",
+    "d": "Çalışma tezgahina alinan ya da hirpalanan hamurun kendini toparlayabilmesi için gerekli dinlendirme yontemidir.",
+    "v": "videolar/g2/v04.mp4",
+    "p": "videolar/g2/v04.jpg"
+   },
+   {
+    "t": "Tartarak Kesme Tekniği",
+    "d": "Tezgaha alinan hamurun terazi yardimiyle tartilmesi ve kesilmesidir. Bu esnada hamurun hirpalanmamasina ve puruzsuz yuzeyin ustte kalmasina dikkat edilmelidir.",
+    "v": "videolar/g2/v05.mp4",
+    "p": "videolar/g2/v05.jpg"
+   },
+   {
+    "t": "Altına Vurarak Pişme Kontrolü Tekniği",
+    "d": "Kabugu ve ici iyi pişen akmegin altına vuruldugunda TOK sesin alınmasıni ve vurma teknigini gosterir.",
+    "v": "videolar/g2/v06.mp4",
+    "p": "videolar/g2/v06.jpg"
+   },
+   {
+    "t": "Kıvamli Hamur Yoğurma Tekniği",
+    "d": "Kulak memesi olarak tabir edilen katlama-carpma yontemiyle yoğrulamayan hamurlarin klasik yoğrulma teknigi",
+    "v": "videolar/g2/v07.mp4",
+    "p": "videolar/g2/v07.jpg"
+   },
+   {
+    "t": "Hamurun Hamur Kesici Yardimiyle Kesilmesi",
+    "d": "İlk Mayalanmasini tamamlamis olan hacimli hamurun hamur kesici yardimiyle yipratilmadan kesilmesi",
+    "v": "videolar/g2/v08.mp4",
+    "p": "videolar/g2/v08.jpg"
+   },
+   {
+    "t": "Topan Hamurun Somun Yapilmasi Tekniği",
+    "d": "Bolunmus olan hamurun topan halden somun sekline donusturulmesi",
+    "v": "videolar/g2/v09.mp4",
+    "p": "videolar/g2/v09.jpg"
+   },
+   {
+    "t": "Somun Hamurlarin Çizilmesi Tekniği",
+    "d": "İkinci kabarmasini tamamlamis somun seklindeki hamurlarin çizilmesi ve fırına verilmesi",
+    "v": "videolar/g2/v10.mp4",
+    "p": "videolar/g2/v10.jpg"
+   },
+   {
+    "t": "Kıvamli Hamur Yoğurma Tekniği",
+    "d": "Kulak memesi olarak tabir edilen katlama-carpma yontemiyle yoğrulamayan hamurlarin klasik yoğrulma teknigi",
+    "v": "videolar/g2/v11.mp4",
+    "p": "videolar/g2/v11.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Yoğrulmayan Ekmek Yapımı",
+  "clips": [
+   {
+    "t": "Esmer Yoğrulmayan Ekmek Malzemelerin Karıştırilmasi",
+    "d": "Beyaz ve Tam Buğday Unu karışımı malzemelerden olusan yoğrulmayan ekmeğin malzemelerinin karıştırilmasi ve mayalanmaya alınması",
+    "v": "videolar/g3/v01.mp4",
+    "p": "videolar/g3/v01.jpg"
+   },
+   {
+    "t": "Esmer Yoğrulmayan Ekmek Hamurunun Katlanmasi ve İkinci Kabarma",
+    "d": "Yoğrulmayan ekmek hamurunun katlanarak ikinci kabarma için kabartma kabina konulmasi",
+    "v": "videolar/g3/v02.mp4",
+    "p": "videolar/g3/v02.jpg"
+   },
+   {
+    "t": "Yoğrulmayan Ekmeğin Fırına Verilmesi",
+    "d": "İkinci kabarmasi tamamlanmis yoğrulmayan ekmeğin sicak pişme kabina alınması ve fırına verilmesi",
+    "v": "videolar/g3/v03.mp4",
+    "p": "videolar/g3/v03.jpg"
+   },
+   {
+    "t": "Beyaz Yoğrulmayan Ekmeğin Fırın Disina Alınması",
+    "d": "Pişen beyaz yoğrulmayan ekmeğin fırından sicak kabi ile disari alınması ve kabinden çıkarilmasi",
+    "v": "videolar/g3/v04.mp4",
+    "p": "videolar/g3/v04.jpg"
+   },
+   {
+    "t": "Beyaz Yorulmayan Ekmek Tereyağ Testi",
+    "d": "Fırından alinan beyaz yoğrulmayan ekmeğin kesilerek tereyağ surulmesi. Seslerden farki farkedecekşiniz.",
+    "v": "videolar/g3/v05.mp4",
+    "p": "videolar/g3/v05.jpg"
+   },
+   {
+    "t": "Esmer Yoğrulmayan Ekmeğin Fırından Alınması ve Kesilmesi",
+    "d": "Pişen Esmer yoğrulmayan ekmeğin fırın disina alinarak kabinden çıkarilmasi ve kesilmesi.",
+    "v": "videolar/g3/v06.mp4",
+    "p": "videolar/g3/v06.jpg"
+   }
+  ]
+ },
+ {
+  "name": "EYM Ekmeği Yapımı ve Kıvam Tutturulmasi",
+  "clips": [
+   {
+    "t": "EYM'ye Koy Ekmeği İçin Malzemelerin Yerlestirilmesi",
+    "d": "EYM'de ornek uygulama olarak Koy Ekmeği yapilmaktadir. Ornek uygulamada toplam 4 Bardak olan Un yerine 3.5 Bardak toplam un konularak ozellikle hatali tarif uygulamasi ve duzeltilmesi uygulanmistir.",
+    "v": "videolar/g4/v01.mp4",
+    "p": "videolar/g4/v01.jpg"
+   },
+   {
+    "t": "EYM'de Hamur Kıvaminin Yapilmasi",
+    "d": "Ozellikle civik yapilan kıvamin goruntulenmesi ve un ilavesi ile kulak memesi denilen kıvama getirilmesi",
+    "v": "videolar/g4/v02.mp4",
+    "p": "videolar/g4/v02.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Sanayi Tipi Ekmek Yapımı",
+  "clips": [
+   {
+    "t": "Yaş Mayalı Hamurun Karilmasi",
+    "d": "Sanayi tipi yas mayali ekmek hamurunun yapilmasi ve karilmasi",
+    "v": "videolar/g5/v01.mp4",
+    "p": "videolar/g5/v01.jpg"
+   },
+   {
+    "t": "Kepek Ekmeklerinin Şekillendirilmesi",
+    "d": "Kepek ekmeklerinin sanildigi gibi Tam Buğday unundan olmadigi, beyaz undan yapilan hamurun disina kepek yuklemek suretiyle yapildigi gorulmektedir.",
+    "v": "videolar/g5/v02.mp4",
+    "p": "videolar/g5/v02.jpg"
+   },
+   {
+    "t": "Ustanın Hamur Şekillendirmesi",
+    "d": "Yoğrulmus olan ekşi hamur ustaca şekillendirilir ve mayalanmaya birakilir.",
+    "v": "videolar/g5/v03.mp4",
+    "p": "videolar/g5/v03.jpg"
+   },
+   {
+    "t": "Topan Hamurlarin Somun Haline Getirilmesi",
+    "d": "Mayalanmis olan hamurlar somun sekline getirilir ve son kabarmasina birakilir",
+    "v": "videolar/g5/v04.mp4",
+    "p": "videolar/g5/v04.jpg"
+   },
+   {
+    "t": "Topan Ekşi Mayalı Hamurlarin Somun Haline Getirilmesi",
+    "d": "Ekşi maya ekmek yapımı esnasinda hamurlar elde islendiginden bu asamada mayalanmis olan hamurlar somun sekline getirilir ve son kaabrmasina birakilir",
+    "v": "videolar/g5/v05.mp4",
+    "p": "videolar/g5/v05.jpg"
+   },
+   {
+    "t": "Ustasından Çiçek Ekmek Yapımı",
+    "d": "Ustasından cicek ekmek yapımı detayli olarak anlatilmektadir.",
+    "v": "videolar/g5/v06.mp4",
+    "p": "videolar/g5/v06.jpg"
+   },
+   {
+    "t": "Hamurun Çizilmesi ve Fırına Verilmesi",
+    "d": "Son kabarmasini tamamlamis olan hamurlar fırına verilmek uzere küreğe alinir, çizilir ve tas fırına verilir.",
+    "v": "videolar/g5/v07.mp4",
+    "p": "videolar/g5/v07.jpg"
+   },
+   {
+    "t": "Topan Hamurun Çizilmesi",
+    "d": "Topan hamurların çizilmesi.",
+    "v": "videolar/g5/v08.mp4",
+    "p": "videolar/g5/v08.jpg"
+   },
+   {
+    "t": "Topan Hamurun Matadora Verilmesi",
+    "d": "Topan hamurun matadora (hamur taşıma tahtası/küreğine) verilmesi.",
+    "v": "videolar/g5/v09.mp4",
+    "p": "videolar/g5/v09.jpg"
+   }
+  ]
+ },
+ {
+  "name": "Sizden Gelen Videolar",
+  "clips": [
+   {
+    "t": "Çiğ Köfte Yoğurma Tekniği",
+    "d": "Malzemelerin katilmasindan sonra yoğurma nasil yapilir?",
+    "v": "videolar/g6/v01.mp4",
+    "p": "videolar/g6/v01.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Yoğururken Toparlama",
+    "d": "Yoğurma esnasinda cig köfte hamuru nasil toparlanir?",
+    "v": "videolar/g6/v02.mp4",
+    "p": "videolar/g6/v02.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Yoğururken Sos İlavesi",
+    "d": "Yoğurma esnasinda sos ilavesi nasil yapilir?",
+    "v": "videolar/g6/v03.mp4",
+    "p": "videolar/g6/v03.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Kıvama Gelme",
+    "d": "Yoğurma esnasinda cig köfte kıvama gelmeye başlayinca nasil gorunur?",
+    "v": "videolar/g6/v04.mp4",
+    "p": "videolar/g6/v04.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Yeşillik İlavesi",
+    "d": "Cig köfte hamuru kıvamini aldiktan sonra yesillik ilavesi nasil yapilir?",
+    "v": "videolar/g6/v05.mp4",
+    "p": "videolar/g6/v05.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Şekillendirme Tekniği",
+    "d": "Kıvamini alan cig köfte hamurunun homojen ve duzenli şekillendirmesi nasil yapilir?",
+    "v": "videolar/g6/v06.mp4",
+    "p": "videolar/g6/v06.jpg"
+   },
+   {
+    "t": "Çiğ Köfte Tabağa Dizme",
+    "d": "Kıvamini alan cig köfte hamurunun şekillendirilmesi ve tabağa dizilmesi nasil yapilir?",
+    "v": "videolar/g6/v07.mp4",
+    "p": "videolar/g6/v07.jpg"
+   }
+  ]
+ }
+]
