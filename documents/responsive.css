@@ -1,0 +1,28 @@
+/* Mobil uyum katmanı - yalnızca dar ekranlarda etkin */
+.m-toggle{display:none}
+@media (max-width:820px){
+ html,body{overflow-x:hidden}
+ #container{width:100%;min-height:0;height:auto!important}
+ #topbar{width:100%;height:auto;position:static}
+ #mmbg,#eima,#eima2{display:none}
+ #banner{position:static;text-align:center}
+ #banner img{max-width:100%;height:auto}
+ #mmenu{position:static;display:flex;flex-wrap:wrap;gap:2px;padding:4px}
+ .mmenu{height:auto;line-height:1.2;padding:9px 12px;font-size:15px;background:#f1e3c8;border-radius:4px}
+ a.mmenu.active{background:#d9b97a}
+ #mainbg{background:none}
+ #sidebar{width:100%;height:auto;float:none}
+ #sidebar>img,#search{display:none}
+ .m-toggle{display:block;width:100%;margin:6px 0;padding:12px;font:bold 16px verdana,sans-serif;background:#8a4b12;color:#fff;border:0;border-radius:4px}
+ #sidebar.m-closed #smenu{display:none}
+ #smenu a.smenu{display:block;padding:8px 10px;border-bottom:1px solid #e6d8bd}
+ #xm1{width:100%;float:none;min-height:0;box-sizing:border-box;padding:0 8px;overflow-x:auto}
+ #footer{margin-left:0}
+ #xm2 img,#xm2 video,#xm2 iframe{max-width:100%;height:auto}
+ #xm2 table{max-width:100%}
+ #xm2 td,#xm2 th{word-wrap:break-word}
+ #xm2 table#table_1,#xm2 table#table_1>tbody,#xm2 table#table_1>tbody>tr,#xm2 table#table_1>tbody>tr>td{display:block;width:100%!important;height:auto!important;box-sizing:border-box}
+ #xm2 table[width]{width:100%!important}
+ #xm2 td[style*="width"]{width:auto!important}
+ body{font-size:16px;-webkit-text-size-adjust:100%}
+}
