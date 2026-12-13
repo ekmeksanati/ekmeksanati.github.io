@@ -73,7 +73,26 @@ $(document).ready(function(){$(".mbox").multibox({zicon:true});});
 <!--areaend-->
 </div>
 		</div>
-		<div id="xm1"><div align="left" id="xm2" class="xm2" data-page="23" data-root="0"><!--page--><div align="center"><table cellpadding="0" cellspacing="0" style="width:622px;" id="table_1">
+		<div id="xm1"><div align="left" id="xm2" class="xm2" data-page="23" data-root="0"><!--page--><!--hero--><style>
+.hm{margin:8px 0 14px;font-family:Georgia,serif;color:#3d2a17;text-align:center}
+.hm h2{margin:6px 0;font-size:22px}.hm p{margin:4px 8px;line-height:1.45}
+.hm form{display:flex;gap:6px;max-width:460px;margin:10px auto}
+.hm input{flex:1;font:inherit;padding:9px;border:1px solid #b99a6a;border-radius:6px}
+.hm button{font:inherit;padding:9px 14px;border:0;border-radius:6px;background:#8a4b12;color:#fff;cursor:pointer}
+.hm .q{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0}
+.hm .q a{padding:8px 13px;border-radius:18px;background:#f1e3c8;color:#5a3512;text-decoration:none;font-weight:bold;font-size:14px;border:1px solid #d9b97a}
+.hm .q a:hover{background:#e6cf9f}
+.hm .d{display:flex;gap:12px;align-items:center;justify-content:center;margin:12px auto;padding:10px;max-width:460px;background:#fff8ea;border:1px solid #e0c99a;border-radius:8px;text-align:left;text-decoration:none;color:inherit}
+.hm .d img{width:96px;height:96px;object-fit:cover;border-radius:6px;flex:none}
+.hm .d small{display:block;color:#8a4b12;font-weight:bold;letter-spacing:.03em}
+.hm .d b{font-size:17px}
+</style>
+<div class="hm"><h2>Ekmek Sanatı'na hoş geldiniz</h2>
+<p>Evde ekmek yapmak isteyenler için, uygulanarak denenmiş 336 tarif, teknikler ve ekmek yapma makinesi (EYM) bilgileri.</p>
+<form action="../arama.html" method="get" role="search"><input name="q" type="search" placeholder="Tarif ara: zeytinli, çavdar, baget…" aria-label="Tarif ara"><button>Ara</button></form>
+<div class="q"><a href="../tarif_galerisi.html">Fotoğraflı tarifler</a><a href="../documents/tarifler_2.html">Tarif listesi</a><a href="../documents/teknikler.html">Teknikler</a><a href="../documents/e_y_m.html">EYM</a><a href="../videolar/index.html">Videolar</a></div>
+<a class="d" id="dr" href="../tarif_galerisi.html" style="display:none"><img alt="" src=""><div><small>BUGÜNÜN ÖNERİSİ</small><b></b></div></a></div>
+<script>(function(){try{var x=new XMLHttpRequest();x.open('GET','../tarifler.json');x.onload=function(){try{var a=JSON.parse(x.responseText),d=new Date(),i=(d.getFullYear()*372+d.getMonth()*31+d.getDate())%a.length,r=a[i],e=document.getElementById('dr');e.href='../'+r[1];e.querySelector('img').src='../'+r[2];e.querySelector('img').alt=r[0];e.querySelector('b').textContent=r[0];e.style.display='flex'}catch(_){}};x.send()}catch(_){}})();</script><!--/hero--><div align="center"><table cellpadding="0" cellspacing="0" style="width:622px;" id="table_1">
 <tr valign="top"><td style="width:26%;height:1697px;"><table width="237px" cellspacing="0" cellpadding="0">
 <tr>
  <td><img src="../images/pastry_v1_2_1.gif" class="cim" alt=""></td>
