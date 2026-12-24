@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ekmeksanati.com/sitemap.xml
+Sitemap: https://ekmeksanati.com/forum/sitemap.xml
